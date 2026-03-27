@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "galia (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "galia (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
